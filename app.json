@@ -1,6 +1,6 @@
 {
   "server": "https://tflx-main-1-c10b7a8bc79d.herokuapp.com",
-  "expired": false,
+  "expired": true,
   "latest": {
     "code": 1
   }
