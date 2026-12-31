@@ -1,5 +1,7 @@
 {
-  "server": "",
+  "server": "https://tflx-main-1-c10b7a8bc79d.herokuapp.com",
   "expired": false,
-  "channel": "https://t.me/"
+  "latest": {
+    "code": 1
+  }
 }
